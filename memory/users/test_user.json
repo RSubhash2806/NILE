@@ -1,0 +1,9 @@
+{
+    "memory": {
+        "BudgetConstraintService": 0.3937,
+        "TimeConstraintService": 0.0,
+        "StressConstraintService": 0.415,
+        "RiskConstraintService": 0.28
+    },
+    "count": 2
+}

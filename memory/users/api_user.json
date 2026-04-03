@@ -1,0 +1,557 @@
+{
+    "user_id": "api_user",
+    "session_count": 74,
+    "constraint_bias": {
+        "BudgetConstraintService": 0.3582020720720723,
+        "TimeConstraintService": 0.0,
+        "StressConstraintService": 0.33837837837837814,
+        "RiskConstraintService": 0.28000000000000014
+    },
+    "category_preferences": {
+        "supermarket": 20,
+        "fast_food": 6,
+        "bakery": 14,
+        "pharmacy": 14,
+        "atm": 14
+    },
+    "budget_behavior": {
+        "over_budget_count": 20,
+        "under_budget_count": 0,
+        "avg_utilization_pct": 148.12,
+        "total_sessions": 20
+    },
+    "vendor_history": [
+        {
+            "vendor": null,
+            "category": "atm",
+            "task": "withdraw cash",
+            "distance_m": 5.60988501,
+            "timestamp": "2026-03-15T17:54:46.287327"
+        },
+        {
+            "vendor": "Shoba super market",
+            "category": "supermarket",
+            "task": "buy groceries",
+            "distance_m": 5.31612745,
+            "timestamp": "2026-03-15T17:54:46.292932"
+        },
+        {
+            "vendor": "Annapurna Bakery",
+            "category": "bakery",
+            "task": "have breakfast",
+            "distance_m": 1.70148559,
+            "timestamp": "2026-03-15T17:59:15.242148"
+        },
+        {
+            "vendor": null,
+            "category": "pharmacy",
+            "task": "buy medicines",
+            "distance_m": 2.43388939,
+            "timestamp": "2026-03-15T17:59:15.246731"
+        },
+        {
+            "vendor": null,
+            "category": "atm",
+            "task": "withdraw cash",
+            "distance_m": 5.60988501,
+            "timestamp": "2026-03-15T17:59:15.250733"
+        },
+        {
+            "vendor": "Shoba super market",
+            "category": "supermarket",
+            "task": "buy groceries",
+            "distance_m": 5.31612745,
+            "timestamp": "2026-03-15T17:59:15.255912"
+        },
+        {
+            "vendor": "Annapurna Bakery",
+            "category": "bakery",
+            "task": "have breakfast",
+            "distance_m": 1.70148559,
+            "timestamp": "2026-03-15T18:01:56.012073"
+        },
+        {
+            "vendor": null,
+            "category": "pharmacy",
+            "task": "buy medicines",
+            "distance_m": 2.43388939,
+            "timestamp": "2026-03-15T18:01:56.017435"
+        },
+        {
+            "vendor": null,
+            "category": "atm",
+            "task": "withdraw cash",
+            "distance_m": 5.60988501,
+            "timestamp": "2026-03-15T18:01:56.023176"
+        },
+        {
+            "vendor": "Shoba super market",
+            "category": "supermarket",
+            "task": "buy groceries",
+            "distance_m": 5.31612745,
+            "timestamp": "2026-03-15T18:01:56.028343"
+        },
+        {
+            "vendor": "Annapurna Bakery",
+            "category": "bakery",
+            "task": "have breakfast",
+            "distance_m": 1.70148559,
+            "timestamp": "2026-03-15T18:06:21.250943"
+        },
+        {
+            "vendor": null,
+            "category": "pharmacy",
+            "task": "buy medicines",
+            "distance_m": 2.43388939,
+            "timestamp": "2026-03-15T18:06:21.257526"
+        },
+        {
+            "vendor": null,
+            "category": "atm",
+            "task": "withdraw cash",
+            "distance_m": 5.60988501,
+            "timestamp": "2026-03-15T18:06:21.261895"
+        },
+        {
+            "vendor": "Shoba super market",
+            "category": "supermarket",
+            "task": "buy groceries",
+            "distance_m": 5.31612745,
+            "timestamp": "2026-03-15T18:06:21.267014"
+        },
+        {
+            "vendor": "Santhrupthi Hotel",
+            "category": "fast_food",
+            "task": "have breakfast",
+            "distance_m": 201.85128576,
+            "timestamp": "2026-03-16T13:09:50.248244"
+        },
+        {
+            "vendor": "Shopping City Hypermarket",
+            "category": "supermarket",
+            "task": "buy a mask",
+            "distance_m": 378.09654579,
+            "timestamp": "2026-03-16T13:09:50.255767"
+        },
+        {
+            "vendor": "Santhrupthi Hotel",
+            "category": "fast_food",
+            "task": "have breakfast",
+            "distance_m": 201.85128576,
+            "timestamp": "2026-03-16T13:15:44.147541"
+        },
+        {
+            "vendor": "Shopping City Hypermarket",
+            "category": "supermarket",
+            "task": "buy a mask",
+            "distance_m": 378.09654579,
+            "timestamp": "2026-03-16T13:15:44.160363"
+        },
+        {
+            "vendor": "Annapurna Bakery",
+            "category": "bakery",
+            "task": "have breakfast",
+            "distance_m": 1.70148559,
+            "timestamp": "2026-03-24T14:51:00.689006"
+        },
+        {
+            "vendor": null,
+            "category": "pharmacy",
+            "task": "buy medicines",
+            "distance_m": 2.43388939,
+            "timestamp": "2026-03-24T14:51:00.695994"
+        },
+        {
+            "vendor": null,
+            "category": "atm",
+            "task": "withdraw cash",
+            "distance_m": 5.60988501,
+            "timestamp": "2026-03-24T14:51:00.704004"
+        },
+        {
+            "vendor": "Shoba super market",
+            "category": "supermarket",
+            "task": "buy groceries",
+            "distance_m": 5.31612745,
+            "timestamp": "2026-03-24T14:51:00.711005"
+        },
+        {
+            "vendor": "Annapurna Bakery",
+            "category": "bakery",
+            "task": "have breakfast",
+            "distance_m": 1.70148559,
+            "timestamp": "2026-03-29T18:03:32.027853"
+        },
+        {
+            "vendor": null,
+            "category": "pharmacy",
+            "task": "buy medicines",
+            "distance_m": 2.43388939,
+            "timestamp": "2026-03-29T18:03:32.032854"
+        },
+        {
+            "vendor": null,
+            "category": "atm",
+            "task": "withdraw cash",
+            "distance_m": 5.60988501,
+            "timestamp": "2026-03-29T18:03:32.039373"
+        },
+        {
+            "vendor": "Shoba super market",
+            "category": "supermarket",
+            "task": "buy groceries",
+            "distance_m": 5.31612745,
+            "timestamp": "2026-03-29T18:03:32.044369"
+        },
+        {
+            "vendor": "Annapurna Bakery",
+            "category": "bakery",
+            "task": "have breakfast",
+            "distance_m": 1.70148559,
+            "timestamp": "2026-03-29T18:12:17.130968"
+        },
+        {
+            "vendor": "pharmacy",
+            "category": "pharmacy",
+            "task": "buy medicines",
+            "distance_m": 2.43388939,
+            "timestamp": "2026-03-29T18:12:17.137014"
+        },
+        {
+            "vendor": "atm",
+            "category": "atm",
+            "task": "withdraw cash",
+            "distance_m": 5.60988501,
+            "timestamp": "2026-03-29T18:12:17.143015"
+        },
+        {
+            "vendor": "Shoba super market",
+            "category": "supermarket",
+            "task": "buy groceries",
+            "distance_m": 5.31612745,
+            "timestamp": "2026-03-29T18:12:17.148004"
+        },
+        {
+            "vendor": "Annapurna Bakery",
+            "category": "bakery",
+            "task": "have breakfast",
+            "distance_m": 1.70148559,
+            "timestamp": "2026-03-29T18:14:25.654368"
+        },
+        {
+            "vendor": "pharmacy",
+            "category": "pharmacy",
+            "task": "buy medicines",
+            "distance_m": 2.43388939,
+            "timestamp": "2026-03-29T18:14:25.661374"
+        },
+        {
+            "vendor": "atm",
+            "category": "atm",
+            "task": "withdraw cash",
+            "distance_m": 5.60988501,
+            "timestamp": "2026-03-29T18:14:25.667368"
+        },
+        {
+            "vendor": "Shoba super market",
+            "category": "supermarket",
+            "task": "buy groceries",
+            "distance_m": 5.31612745,
+            "timestamp": "2026-03-29T18:14:25.674386"
+        },
+        {
+            "vendor": "Annapurna Bakery",
+            "category": "bakery",
+            "task": "have breakfast",
+            "distance_m": 1.70148559,
+            "timestamp": "2026-03-29T18:19:31.887549"
+        },
+        {
+            "vendor": "pharmacy",
+            "category": "pharmacy",
+            "task": "buy medicines",
+            "distance_m": 2.43388939,
+            "timestamp": "2026-03-29T18:19:31.895110"
+        },
+        {
+            "vendor": "atm",
+            "category": "atm",
+            "task": "withdraw cash",
+            "distance_m": 5.60988501,
+            "timestamp": "2026-03-29T18:19:31.901101"
+        },
+        {
+            "vendor": "Shoba super market",
+            "category": "supermarket",
+            "task": "buy groceries",
+            "distance_m": 5.31612745,
+            "timestamp": "2026-03-29T18:19:31.907099"
+        },
+        {
+            "vendor": "Annapurna Bakery",
+            "category": "bakery",
+            "task": "have breakfast",
+            "distance_m": 1.70148559,
+            "timestamp": "2026-04-03T11:45:41.128784"
+        },
+        {
+            "vendor": "pharmacy",
+            "category": "pharmacy",
+            "task": "buy medicines",
+            "distance_m": 2.43388939,
+            "timestamp": "2026-04-03T11:45:41.135490"
+        },
+        {
+            "vendor": "atm",
+            "category": "atm",
+            "task": "withdraw cash",
+            "distance_m": 5.60988501,
+            "timestamp": "2026-04-03T11:45:41.143077"
+        },
+        {
+            "vendor": "Shoba super market",
+            "category": "supermarket",
+            "task": "buy groceries",
+            "distance_m": 5.31612745,
+            "timestamp": "2026-04-03T11:45:41.150647"
+        },
+        {
+            "vendor": "Annapurna Bakery",
+            "category": "bakery",
+            "task": "have breakfast",
+            "distance_m": 1.70148559,
+            "timestamp": "2026-04-03T12:24:19.210757"
+        },
+        {
+            "vendor": "pharmacy",
+            "category": "pharmacy",
+            "task": "buy medicines",
+            "distance_m": 2.43388939,
+            "timestamp": "2026-04-03T12:24:19.217818"
+        },
+        {
+            "vendor": "atm",
+            "category": "atm",
+            "task": "withdraw cash",
+            "distance_m": 5.60988501,
+            "timestamp": "2026-04-03T12:24:19.225830"
+        },
+        {
+            "vendor": "Shoba super market",
+            "category": "supermarket",
+            "task": "buy groceries",
+            "distance_m": 5.31612745,
+            "timestamp": "2026-04-03T12:24:19.232859"
+        },
+        {
+            "vendor": "Annapurna Bakery",
+            "category": "bakery",
+            "task": "have breakfast",
+            "distance_m": 1.70148559,
+            "timestamp": "2026-04-03T12:55:10.904760"
+        },
+        {
+            "vendor": "pharmacy",
+            "category": "pharmacy",
+            "task": "buy medicines",
+            "distance_m": 2.43388939,
+            "timestamp": "2026-04-03T12:55:10.915772"
+        },
+        {
+            "vendor": "atm",
+            "category": "atm",
+            "task": "withdraw cash",
+            "distance_m": 5.60988501,
+            "timestamp": "2026-04-03T12:55:10.925428"
+        },
+        {
+            "vendor": "Shoba super market",
+            "category": "supermarket",
+            "task": "buy groceries",
+            "distance_m": 5.31612745,
+            "timestamp": "2026-04-03T12:55:10.933428"
+        }
+    ],
+    "session_log": [
+        {
+            "session": 55,
+            "intent": "navigate",
+            "task_count": 2,
+            "within_budget": false,
+            "stop_count": 2,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-15T17:34:15.920682"
+        },
+        {
+            "session": 56,
+            "intent": "navigate",
+            "task_count": 2,
+            "within_budget": false,
+            "stop_count": 2,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-15T17:34:34.338711"
+        },
+        {
+            "session": 57,
+            "intent": "navigate",
+            "task_count": 2,
+            "within_budget": false,
+            "stop_count": 2,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-15T17:34:59.731428"
+        },
+        {
+            "session": 58,
+            "intent": "navigate",
+            "task_count": 2,
+            "within_budget": false,
+            "stop_count": 2,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-15T17:41:54.913746"
+        },
+        {
+            "session": 59,
+            "intent": "navigate",
+            "task_count": 4,
+            "within_budget": false,
+            "stop_count": 4,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-15T17:43:19.325659"
+        },
+        {
+            "session": 60,
+            "intent": "navigate",
+            "task_count": 4,
+            "within_budget": false,
+            "stop_count": 4,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-15T17:47:00.537188"
+        },
+        {
+            "session": 61,
+            "intent": "navigate",
+            "task_count": 4,
+            "within_budget": false,
+            "stop_count": 4,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-15T17:54:46.297602"
+        },
+        {
+            "session": 62,
+            "intent": "navigate",
+            "task_count": 4,
+            "within_budget": false,
+            "stop_count": 4,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-15T17:59:15.261971"
+        },
+        {
+            "session": 63,
+            "intent": "navigate",
+            "task_count": 4,
+            "within_budget": false,
+            "stop_count": 4,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-15T18:01:56.035202"
+        },
+        {
+            "session": 64,
+            "intent": "navigate",
+            "task_count": 4,
+            "within_budget": false,
+            "stop_count": 4,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-15T18:06:21.273535"
+        },
+        {
+            "session": 65,
+            "intent": "navigate",
+            "task_count": 2,
+            "within_budget": false,
+            "stop_count": 2,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-16T13:09:50.263342"
+        },
+        {
+            "session": 66,
+            "intent": "navigate",
+            "task_count": 2,
+            "within_budget": false,
+            "stop_count": 2,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-16T13:15:44.166720"
+        },
+        {
+            "session": 67,
+            "intent": "navigate",
+            "task_count": 4,
+            "within_budget": false,
+            "stop_count": 4,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-24T14:51:00.719361"
+        },
+        {
+            "session": 68,
+            "intent": "navigate",
+            "task_count": 4,
+            "within_budget": false,
+            "stop_count": 4,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-29T18:03:32.050371"
+        },
+        {
+            "session": 69,
+            "intent": "navigate",
+            "task_count": 4,
+            "within_budget": false,
+            "stop_count": 4,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-29T18:12:17.153002"
+        },
+        {
+            "session": 70,
+            "intent": "navigate",
+            "task_count": 4,
+            "within_budget": false,
+            "stop_count": 4,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-29T18:14:25.681382"
+        },
+        {
+            "session": 71,
+            "intent": "navigate",
+            "task_count": 4,
+            "within_budget": false,
+            "stop_count": 4,
+            "budget_pressure": "high",
+            "timestamp": "2026-03-29T18:19:31.914102"
+        },
+        {
+            "session": 72,
+            "intent": "navigate",
+            "task_count": 4,
+            "within_budget": false,
+            "stop_count": 4,
+            "budget_pressure": "high",
+            "timestamp": "2026-04-03T11:45:41.158919"
+        },
+        {
+            "session": 73,
+            "intent": "navigate",
+            "task_count": 4,
+            "within_budget": false,
+            "stop_count": 4,
+            "budget_pressure": "high",
+            "timestamp": "2026-04-03T12:24:19.242862"
+        },
+        {
+            "session": 74,
+            "intent": "navigate",
+            "task_count": 4,
+            "within_budget": false,
+            "stop_count": 4,
+            "budget_pressure": "high",
+            "timestamp": "2026-04-03T12:55:10.943417"
+        }
+    ]
+}

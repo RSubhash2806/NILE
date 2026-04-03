@@ -1,0 +1,22 @@
+graphhopper:
+  datareader.file: karnataka-latest.osm.pbf
+  graph.location: graph-cache
+
+  datareader.bounding_box: 77.46,12.83,77.75,13.15
+
+  import.osm.ignored_highways: motorway_link,trunk_link
+
+  profiles:
+    - name: car
+      custom_model:
+        speed:
+          - if: "true"
+            limit_to: 120
+
+  profiles_ch:
+    - profile: car
+
+server:
+  application_connectors:
+    - type: http
+      port: 8989
